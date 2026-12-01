@@ -12,7 +12,7 @@ multicore = ["orchard/multicore"]
 [dependencies]
 orchard.workspace = true
 blake2b_simd.workspace = true
-nonempty = "0.11"
+nonempty = "0.12"
 incrementalmerkletree.workspace = true
 
 [dev-dependencies]
