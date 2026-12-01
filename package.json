@@ -1,0 +1,45 @@
+{
+  "name": "zelysium",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev --webpack --hostname 127.0.0.1 --port 3194",
+    "build": "next build --webpack",
+    "typecheck": "tsc --noEmit",
+    "test": "node --test tests/*.test.mjs",
+    "verify": "npm run format:check && npm run check:repository && npm run typecheck && npm test && npm run build",
+    "preview": "python3 -m http.server 3194 --bind 127.0.0.1 --directory out",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "check:repository": "node scripts/check-repository.mjs"
+  },
+  "dependencies": {
+    "next": "16.4.5",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "26.6.6",
+    "@types/react": "19.3.0",
+    "@types/react-dom": "19.3.0",
+    "prettier": "3.9.10",
+    "sharp": "0.35.6",
+    "typescript": "7.0.2"
+  },
+  "description": "Privacy primitives and a read-only Elysium client, with the Zelysium website.",
+  "license": "MIT",
+  "engines": {
+    "node": ">=24 <25"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ZelysiumLabs/zelysium.git"
+  },
+  "homepage": "https://zelysium.xyz",
+  "bugs": {
+    "url": "https://github.com/ZelysiumLabs/zelysium/issues"
+  },
+  "overrides": {
+    "sharp": "$sharp"
+  }
+}

@@ -1,0 +1,15 @@
+node_modules/
+.next/
+out/
+target/
+coverage/
+.env*
+!.env.example
+*.tsbuildinfo
+__pycache__/
+*.pyc
+.DS_Store
+.openai/
+.netlify/
+.vercel/
+.venv/

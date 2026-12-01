@@ -1,0 +1,20 @@
+[package]
+name = "zelysium-payments"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+
+[features]
+default = ["multicore"]
+multicore = ["orchard/multicore"]
+
+[dependencies]
+orchard.workspace = true
+blake2b_simd.workspace = true
+nonempty = "0.11"
+incrementalmerkletree.workspace = true
+
+[dev-dependencies]
+rand.workspace = true
+incrementalmerkletree.workspace = true
