@@ -10,11 +10,11 @@ const dmSans = localFont({
   weight: "100 1000",
 });
 export const metadata: Metadata = {
-  title: { default: "Zelysium | Privacy for Elysium", template: "%s | Zelysium" },
+  title: { default: "Zelysium | Privacy Protocol on Elysium", template: "%s | Zelysium" },
   description: site.description,
   ...(site.url ? { metadataBase: new URL(site.url), alternates: { canonical: "/" } } : {}),
   openGraph: {
-    title: "Zelysium | Privacy for Elysium",
+    title: "Zelysium | Privacy Protocol on Elysium",
     description: site.description,
     type: "website",
     siteName: "Zelysium",
@@ -25,7 +25,7 @@ export const metadata: Metadata = {
               url: "/brand/social-card.png",
               width: 1200,
               height: 630,
-              alt: "Zelysium. Your world. Kept yours.",
+              alt: "Zelysium, the privacy protocol on Elysium.",
             },
           ],
         }
@@ -33,7 +33,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Zelysium | Privacy for Elysium",
+    title: "Zelysium | Privacy Protocol on Elysium",
     description: site.description,
     ...(site.url ? { images: ["/brand/social-card.png"] } : {}),
   },
