@@ -10,15 +10,15 @@ export default function Page() {
         <details open>
           <summary>What is Zelysium?</summary>
           <p>
-            Zelysium is a privacy project for the Elysium ecosystem, designed around shielded
-            balances, private transfers and intentional disclosure.
+            Zelysium is the privacy protocol on Elysium, designed around shielded balances, private
+            transfers and selective disclosure. The wallet is one way to use it.
           </p>
         </details>
         <details>
           <summary>Is Elysium itself a privacy network?</summary>
           <p>
-            Elysium is an EVM execution layer for the Hyperliquid ecosystem. Zelysium is a separate
-            project proposing a shielded environment on that infrastructure.
+            Elysium is an EVM execution layer for the Hyperliquid ecosystem. Zelysium brings the
+            privacy protocol for assets and applications built there.
           </p>
         </details>
         <details>

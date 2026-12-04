@@ -13,8 +13,8 @@ export default function Page() {
         <p className="eyebrow">1 December 2026</p>
         <h2>Meet Zelysium.</h2>
         <p>
-          We’re building a private space for assets on Elysium. The starting point is
-          straightforward: a payment shouldn’t require someone to expose the rest of their wallet.
+          Zelysium is the privacy protocol on Elysium. It is designed for shielded balances, private
+          transfers and selective sharing across the ecosystem.
         </p>
         <p>
           The project brings together its identity, website, documentation, payment primitives,

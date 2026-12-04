@@ -67,7 +67,7 @@ export function Footer() {
             <Mark />
             <span>ZELYSIUM</span>
           </Link>
-          <p>A private space on Elysium.</p>
+          <p>The privacy protocol on Elysium.</p>
         </div>
         <div className="footer-group">
           <span>Explore</span>

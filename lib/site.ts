@@ -12,7 +12,7 @@ export function httpsUrl(value?: string): string | undefined {
 export const site = {
   name: "Zelysium",
   description:
-    "A private space for your assets on Elysium. Explore the design for shielded balances, private transfers and disclosure on your terms.",
+    "Zelysium is the privacy protocol on Elysium. Shielded balances, private transfers and selective sharing for assets and applications.",
   url: httpsUrl(process.env.NEXT_PUBLIC_SITE_URL || "https://zelysium.xyz"),
   github: httpsUrl(
     process.env.NEXT_PUBLIC_GITHUB_URL || "https://github.com/ZelysiumLabs/zelysium",

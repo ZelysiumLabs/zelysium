@@ -3,7 +3,7 @@
 [![Checks](https://github.com/ZelysiumLabs/zelysium/actions/workflows/checks.yml/badge.svg)](https://github.com/ZelysiumLabs/zelysium/actions/workflows/checks.yml)
 [![License: MIT](https://img.shields.io/badge/code-MIT-93d9ee)](LICENSE)
 
-**Privacy for Elysium.** Payment validation, encrypted seed storage, a read-only Elysium client, and the source for [zelysium.xyz](https://zelysium.xyz/).
+**The privacy protocol on Elysium.** Zelysium is being built for shielded balances, private transfers and selective sharing across wallets and applications. This repository contains the payment core, supporting libraries and the source for [zelysium.xyz](https://zelysium.xyz/).
 
 [Website](https://zelysium.xyz/) · [Documentation](https://zelysium.xyz/docs/) · [Engineering guide](docs/README.md) · [X](https://x.com/ZelysiumLabs)
 

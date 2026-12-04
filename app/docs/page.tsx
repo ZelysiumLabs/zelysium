@@ -6,9 +6,7 @@ export default function Page() {
     <main id="main" className="document">
       <p className="eyebrow">Zelysium documentation</p>
       <h1>A little clarity.</h1>
-      <p className="lead">
-        The ideas and architecture behind a private space for your assets on Elysium.
-      </p>
+      <p className="lead">The design and architecture of the privacy protocol on Elysium.</p>
       <div className="card-grid">
         <Link className="card-link" href="/docs/privacy/">
           <span className="card-label">PRIVACY</span>
@@ -28,9 +26,8 @@ export default function Page() {
       </div>
       <h2>The starting point</h2>
       <p>
-        Public ledgers make balances and transaction relationships easy to inspect. Zelysium
-        explores a different experience for Elysium: a shielded space where a user can hold assets
-        and send payments without publishing each private payment’s amount or recipient.
+        Zelysium is the privacy protocol on Elysium. Its design brings shielded balances, private
+        transfers and selective sharing to assets and applications across the ecosystem.
       </p>
       <p>
         The repository includes payment validation primitives, encrypted wallet seed tooling, an

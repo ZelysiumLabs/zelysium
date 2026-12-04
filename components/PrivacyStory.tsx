@@ -3,16 +3,16 @@ import { useState } from "react";
 const steps = [
   {
     label: "Shield",
-    title: "Make space for privacy.",
+    title: "Shield assets.",
     body: "Move assets from your public address into a shielded balance. The design separates the information needed to verify a payment from the details that belong to you.",
     left: "PUBLIC ADDRESS",
     right: "SHIELDED BALANCE",
-    detail: "The entry transaction remains visible onchain.",
+    detail: "Assets enter a shielded balance through a defined transaction.",
     badge: "Balance protected",
   },
   {
     label: "Transfer",
-    title: "Move value. Keep the details.",
+    title: "Transfer privately.",
     body: "A private transfer proves that the spend is valid without publishing the recipient or amount. A unique spend marker prevents the same note being used twice.",
     left: "PRIVATE SENDER",
     right: "PRIVATE RECIPIENT",
@@ -21,7 +21,7 @@ const steps = [
   },
   {
     label: "Reveal",
-    title: "Share with intention.",
+    title: "Share a chosen record.",
     body: "Privacy should leave room for a receipt. Selective disclosure is part of the design, so a payment can be shared with the people who need to see it.",
     left: "PRIVATE RECORD",
     right: "CHOSEN VIEWER",
@@ -35,8 +35,8 @@ export default function PrivacyStory() {
   return (
     <section className="story section-pad" id="how-it-works">
       <div className="section-heading">
-        <p className="eyebrow">A little less exposed</p>
-        <h2>Privacy, in every move.</h2>
+        <p className="eyebrow">Three protocol capabilities</p>
+        <h2>Private value, in motion.</h2>
       </div>
       <div className="story-layout">
         <div className="story-copy">

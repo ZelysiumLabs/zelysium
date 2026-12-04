@@ -16,15 +16,15 @@ export default function Home() {
           />
         </div>
         <div className="hero-copy">
-          <p className="eyebrow hero-eyebrow">PRIVACY FOR ELYSIUM</p>
+          <p className="eyebrow hero-eyebrow">THE PRIVACY PROTOCOL ON ELYSIUM</p>
           <h1>
             Your world.
             <br />
             <span>Kept yours.</span>
           </h1>
           <p className="hero-description">
-            A private space for your assets on Elysium.
-            <br className="desktop-break" /> Built around what you choose to share.
+            Shielded balances, private transfers and selective sharing.
+            <br className="desktop-break" /> Built for assets and applications on Elysium.
           </p>
           <div className="hero-actions">
             <a className="button light" href="#privacy">
@@ -37,7 +37,7 @@ export default function Home() {
         </div>
         <div className="hero-base">
           <span className="mini-mark">
-            <Mark /> A new space for onchain privacy
+            <Mark /> Zelysium is the privacy protocol on Elysium
           </span>
           <a className="scroll-label" href="#privacy">
             SCROLL TO EXPLORE <span className="scroll-line" />
@@ -50,53 +50,54 @@ export default function Home() {
           <span className="small-wordmark">ZELYSIUM</span>
         </div>
         <h2>
-          Your wallet shouldn’t
+          Privacy should belong
           <br />
-          tell your <em>whole story.</em>
+          to <em>every transaction.</em>
         </h2>
         <div className="manifesto-bottom">
-          <p>A payment can say too much. Your balance. Who you know. What you do next.</p>
+          <p>Move value with the details in your hands.</p>
           <p>
-            Zelysium is being built to give Elysium users a private space for their assets, with
-            proofs that verify activity while keeping the details out of view.
+            Zelysium is building a shielded payment protocol for Elysium. Proofs are designed to
+            validate transfers while amounts and recipients stay private. A wallet is one way to use
+            it.
           </p>
         </div>
       </section>
       <PrivacyStory />
       <section className="boundary section-pad">
         <div>
-          <p className="eyebrow">Privacy, by design</p>
+          <p className="eyebrow">Inside the protocol</p>
           <h2>
-            Private by design.
+            One shared foundation.
             <br />
-            <span>Yours to understand.</span>
+            <span>Many ways to use it.</span>
           </h2>
           <p>
-            Useful privacy starts with knowing what it protects. We make the model part of the
-            product.
+            Shielded notes, payment proofs and selective disclosure form the core. Wallets and
+            applications can build different experiences around the same rules.
           </p>
           <Link className="button outline" href="/docs/privacy/">
-            Understand the privacy model
+            Explore the protocol
           </Link>
         </div>
         <div className="boundary-table">
           <div className="boundary-row">
             <span>Shielded balances</span>
-            <strong>Private</strong>
+            <strong>Encrypted notes</strong>
           </div>
           <div className="boundary-row">
-            <span>Private transfer amounts</span>
-            <strong>Private</strong>
+            <span>Private transfers</span>
+            <strong>Payment proofs</strong>
           </div>
           <div className="boundary-row">
-            <span>Entry and exit transactions</span>
-            <span>Public</span>
+            <span>Selective sharing</span>
+            <strong>Chosen receipts</strong>
           </div>
           <div className="boundary-row">
-            <span>Transaction timing & fees</span>
-            <span>Public</span>
+            <span>Elysium integration</span>
+            <strong>Protocol design</strong>
           </div>
-          <p>Target properties of the protocol design.</p>
+          <p>One protocol, with room for wallets and applications to build on it.</p>
         </div>
       </section>
       <section className="elysium-section section-pad">
@@ -109,13 +110,13 @@ export default function Home() {
         <div>
           <p className="eyebrow">At home in the ecosystem</p>
           <h2>
-            A private side
+            The private side
             <br />
             of Elysium.
           </h2>
           <p>
-            Elysium brings EVM execution to the Hyperliquid ecosystem. Zelysium is designed to bring
-            a private space to the assets and applications that live there.
+            Elysium brings EVM execution to the Hyperliquid ecosystem. Zelysium is building a
+            privacy protocol for moving assets there with more control over what people reveal.
           </p>
           <div className="ecosystem-tags">
             <span>EVM architecture</span>

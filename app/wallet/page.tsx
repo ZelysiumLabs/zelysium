@@ -1,16 +1,17 @@
 import Link from "next/link";
 import { site } from "@/lib/site";
 export const metadata = {
-  title: "A wallet with room for privacy.",
+  title: "A wallet for the privacy protocol.",
   alternates: { canonical: "/wallet/" },
 };
 export default function Page() {
   return (
     <main id="main" className="document">
       <p className="eyebrow">The Zelysium wallet</p>
-      <h1>A wallet with room for privacy.</h1>
+      <h1>One way to use Zelysium.</h1>
       <p className="lead">
-        Shield, send and recover. A simpler experience for the private side of Elysium.
+        The wallet gives people a direct way to shield, send and recover with the Zelysium privacy
+        protocol on Elysium.
       </p>
       <div className="card-grid">
         <div className="info-card">
