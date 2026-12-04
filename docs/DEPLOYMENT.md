@@ -15,12 +15,12 @@ The live domain uses GitHub Pages. Deploy `out/` with a Pages artifact workflow 
 
 ## Release checks
 
-- Inspect the homepage, builder page, documentation and status page at desktop and mobile widths.
+- Inspect the homepage, builder page and documentation at desktop and mobile widths.
 - Open the mobile menu and exercise the privacy explanation controls.
 - Follow the official GitHub and X links from the deployed page.
 - Check HTTP status, TLS, asset loading, canonical URLs and the 404 page.
 - Confirm the published commit matches the intended source revision.
 
-This public checkout contains the website assets and already-published article. It does not contain campaign drafts, film masters, source ZIPs, operator credentials or private hosting manifests. Do not add those to a deployment.
+This public checkout contains the website assets. Campaign drafts, film masters, source ZIPs, operator credentials and private hosting manifests stay outside the deployment.
 
 Use HTTPS. Hosts supporting response headers should set `X-Content-Type-Options: nosniff`, `Referrer-Policy: no-referrer` and a frame-ancestor policy. GitHub Pages does not provide arbitrary response-header configuration. No analytics or wallet connection is included.

@@ -133,8 +133,7 @@ p {
 .header-cta:hover {
   background: #163b44;
 }
-.menu-button,
-.mobile-status {
+.menu-button {
   display: none;
 }
 .eyebrow {
@@ -277,13 +276,6 @@ p {
 .mini-mark svg {
   width: 19px;
   height: 19px;
-}
-.status-label {
-  padding: 5px 12px;
-  border: 1px solid #3b5860;
-  border-radius: 30px;
-  color: #c0d2d6;
-  font-size: 12px;
 }
 .scroll-label {
   display: flex;
@@ -925,17 +917,6 @@ p {
   color: var(--blue);
   margin-bottom: 25px;
 }
-.notice {
-  padding: 24px 27px;
-  border-left: 2px solid var(--blue);
-  background: #102d35;
-  margin: 35px 0;
-  max-width: 850px;
-}
-.notice p {
-  margin: 0;
-  font-size: 16px;
-}
 .doc-table {
   width: 100%;
   border-collapse: collapse;
@@ -956,43 +937,6 @@ p {
 }
 .doc-table td {
   color: #abc1c7;
-}
-.status-stack {
-  display: flex;
-  flex-direction: column;
-  gap: 0;
-  border: 1px solid #294b57;
-  border-radius: 7px;
-  overflow: hidden;
-  max-width: 850px;
-}
-.status-item {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 20px;
-  padding: 22px 28px;
-  background: #09242c;
-  border-bottom: 1px solid #294b57;
-}
-.status-item:last-child {
-  border: 0;
-}
-.status-item p {
-  margin: 0;
-  font-size: 14px;
-}
-.status-item strong {
-  font-size: 14px;
-  font-weight: 500;
-}
-.badge {
-  font: 11px var(--font-mono);
-  color: var(--blue);
-  white-space: nowrap;
-  border: 1px solid #3b616e;
-  border-radius: 4px;
-  padding: 5px 9px;
 }
 .brand-preview {
   border: 1px solid var(--line);
@@ -1209,9 +1153,6 @@ p {
     padding: 13px 0;
     font-size: 17px;
   }
-  .mobile-status {
-    display: block;
-  }
   .hero {
     height: auto;
     min-height: 920px;
@@ -1273,9 +1214,6 @@ p {
   }
   .scroll-label {
     display: none;
-  }
-  .status-label {
-    font-size: 10px;
   }
   .section-pad {
     padding: 65px 6%;
@@ -1494,27 +1432,11 @@ p {
   .doc-table td {
     padding: 14px 8px;
   }
-  .status-item {
-    padding: 18px;
-    align-items: flex-start;
-  }
-  .status-item p {
-    font-size: 12px;
-  }
-  .badge {
-    font-size: 9px;
-  }
   .brand-preview {
     padding: 40px 20px;
   }
   .swatches {
     grid-template-columns: repeat(3, 1fr);
-  }
-  .notice {
-    padding: 20px;
-  }
-  .notice p {
-    font-size: 15px;
   }
   .desktop-break {
     display: none;

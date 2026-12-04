@@ -40,9 +40,6 @@ export function Header() {
               {n.label}
             </Link>
           ))}
-          <Link className="mobile-status" href="/status/">
-            Launch status
-          </Link>
         </nav>
         <Link href={site.wallet || "/wallet/"} className="header-cta">
           {site.wallet ? "Open wallet" : "Explore Zelysium"}
@@ -76,7 +73,6 @@ export function Footer() {
           <span>Explore</span>
           <Link href="/wallet/">Wallet</Link>
           <Link href="/explorer/">Explorer</Link>
-          <Link href="/status/">Launch status</Link>
         </div>
         <div className="footer-group">
           <span>Understand</span>

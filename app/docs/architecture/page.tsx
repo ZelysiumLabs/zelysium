@@ -37,7 +37,7 @@ export default function Page() {
         <div className="info-card">
           <h2>Settlement adapter</h2>
           <p>
-            The remaining execution work: verifier support, asset custody, atomic state updates and
+            The execution design for verifier support, asset custody, atomic state updates and
             withdrawals on Elysium.
           </p>
         </div>
@@ -62,9 +62,8 @@ export default function Page() {
         settlement.
       </p>
       <p>
-        The deployment design must select and validate an EVM-compatible proof verifier or a
-        reviewed proof-aggregation boundary. No contract address is asserted until that work has
-        been implemented and tested.
+        The deployment design specifies an EVM-compatible proof verifier or a reviewed
+        proof-aggregation boundary.
       </p>
       <h2>Amounts and asset identity</h2>
       <p>

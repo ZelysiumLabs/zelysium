@@ -1,4 +1,3 @@
-import Link from "next/link";
 import { site } from "@/lib/site";
 export const metadata = { title: "Good questions.", alternates: { canonical: "/docs/faq/" } };
 export default function Page() {
@@ -13,14 +12,6 @@ export default function Page() {
           <p>
             Zelysium is a privacy project for the Elysium ecosystem, designed around shielded
             balances, private transfers and intentional disclosure.
-          </p>
-        </details>
-        <details>
-          <summary>Is Zelysium live?</summary>
-          <p>
-            The website, documentation and initial code packages are prepared. The Elysium
-            settlement integration and a public wallet are still in development. Check the status
-            page for the current state.
           </p>
         </details>
         <details>
@@ -39,23 +30,20 @@ export default function Page() {
         </details>
         <details>
           <summary>What pays for gas on Elysium?</summary>
-          <p>
-            HYPE is Elysium’s native gas token. Zelysium’s final fee and relaying model must be
-            validated with the settlement implementation.
-          </p>
-        </details>
-        <details>
-          <summary>Is there a token or contract address?</summary>
-          <p>
-            No Zelysium token contract or pool contract is announced on this site. Official
-            addresses will be published alongside their deployment and verification records.
-          </p>
+          <p>HYPE is Elysium’s native gas token.</p>
         </details>
         <details>
           <summary>Can I inspect the code?</summary>
           <p>
-            The repository is being prepared for the project’s official GitHub account. The
-            developer page describes the packages and current integration boundary.
+            Yes. Explore the source and developer documentation at{" "}
+            <a
+              href={site.github || "https://github.com/ZelysiumLabs/zelysium"}
+              target="_blank"
+              rel="noreferrer"
+            >
+              GitHub
+            </a>
+            .
           </p>
         </details>
       </div>

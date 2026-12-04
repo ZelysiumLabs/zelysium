@@ -39,9 +39,6 @@ export default function Home() {
           <span className="mini-mark">
             <Mark /> A new space for onchain privacy
           </span>
-          <Link href="/status/" className="status-label">
-            In development
-          </Link>
           <a className="scroll-label" href="#privacy">
             SCROLL TO EXPLORE <span className="scroll-line" />
           </a>
@@ -68,11 +65,11 @@ export default function Home() {
       <PrivacyStory />
       <section className="boundary section-pad">
         <div>
-          <p className="eyebrow">Know the boundary</p>
+          <p className="eyebrow">Privacy, by design</p>
           <h2>
             Private by design.
             <br />
-            <span>Clear about the details.</span>
+            <span>Yours to understand.</span>
           </h2>
           <p>
             Useful privacy starts with knowing what it protects. We make the model part of the

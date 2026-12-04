@@ -11,12 +11,9 @@ const routes = [
   "/docs/architecture/",
   "/docs/faq/",
   "/docs/privacy/",
-  "/docs/roadmap/",
   "/explorer/",
   "/privacy/",
-  "/status/",
   "/updates/",
-  "/updates/privacy-and-enforcement/",
   "/wallet/",
 ];
 

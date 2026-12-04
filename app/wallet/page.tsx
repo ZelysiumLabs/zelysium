@@ -12,12 +12,6 @@ export default function Page() {
       <p className="lead">
         Shield, send and recover. A simpler experience for the private side of Elysium.
       </p>
-      <div className="notice">
-        <p>
-          Public wallet access is in development. The wallet opens here when its verified Elysium
-          deployment is ready.
-        </p>
-      </div>
       <div className="card-grid">
         <div className="info-card">
           <h2>Your keys, close by</h2>
@@ -39,9 +33,6 @@ export default function Page() {
         <div className="doc-actions">
           <Link className="button light" href="/docs/privacy/">
             Understand the model
-          </Link>
-          <Link className="button outline" href="/status/">
-            View launch status
           </Link>
         </div>
       )}

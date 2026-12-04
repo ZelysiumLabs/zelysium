@@ -52,16 +52,13 @@ cargo test --workspace --lib`}</code>
       <p>
         The repository’s Elysium specification defines required verifier behavior, chain and asset
         domains, decimal conversion, nullifier updates and withdrawal authorization. The RPC client
-        makes read-only network observations. It does not submit a shielded transfer.
+        reads Elysium network data.
       </p>
       <h2>Contributing</h2>
       <p>
         Engineering issues should identify the affected boundary, expected invariant and a
         reproducible test. Never include a seed, spending key, recovery file or service credential.
       </p>
-      <Link href="/docs/roadmap/" className="text-link">
-        Explore the development path
-      </Link>
     </main>
   );
 }
